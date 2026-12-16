@@ -32,17 +32,17 @@ My current focus is translating mathematical models and signal-processing algori
 - **Digital signal processing:** FIR/IIR filter structures, frequency response, quantization and spectral analysis.
 - **Embedded SoC design:** Zynq hardware/software integration, AXI interfaces and Vivado IP integration.
 
-## Portfolio roadmap
+## FPGA & DSP research portfolio
 
-I am developing independent projects to extend my academic work. These are planned research and engineering activities, not completed FPGA prototypes.
+Independent learning experiments are now available as AI-assisted reference baselines for review and personal extension. Software checks have passed; FPGA synthesis and physical validation remain pending.
 
-| Project | Planned investigation |
+| Project | Current status |
 | --- | --- |
-| FPGA hardware acceleration | Sequential and pipelined architectures; synthesis resource and timing comparisons |
-| Digital filter design | Mathematical reference models, C/C++ implementation and fixed-point error analysis |
-| Digital lock-in amplifier | Synchronous detection, noise rejection and eventual FPGA implementation |
+| [FPGA HLS Accelerators](https://github.com/Arhyaj/fpga-hls-accelerators) | Integer square root: iterative and unrolled C++ versions, 296,608 host input checks; HLS synthesis pending. |
+| [Digital Signal Processing](https://github.com/Arhyaj/digital-signal-processing) | Second-order Butterworth design and direct-form II transposed implementation, checked against SciPy. |
+| [Digital Lock-in Amplifier](https://github.com/Arhyaj/digital-lock-in-amplifier) | Software reference for quadrature detection of a synthetic noisy signal; FPGA implementation planned. |
 
-For each project, I aim to document the mathematical model, implementation, verification, reproducible results and limitations.
+The next milestones are independent extensions, reproducible synthesis reports, fixed-point analysis and experimental validation.
 
 ## Opportunities
 
